@@ -13,7 +13,7 @@ Turns a plain-text script into a narrated WAV and MP3, using the XTTS-v2 text-to
 
 ## Setup
 
-You need Python, [ffmpeg](https://ffmpeg.org/) and the XTTS-v2 model files. The script looks for the model in the macOS location `~/Library/Application Support/tts/tts_models--multilingual--multi-dataset--xtts_v2`. Change `MODEL_DIR` in `generate_audiobook.py` if yours is somewhere else.
+You need Python 3.11 (the version this was built with), [ffmpeg](https://ffmpeg.org/) and the XTTS-v2 model files. The script looks for the model in the macOS location `~/Library/Application Support/tts/tts_models--multilingual--multi-dataset--xtts_v2`. Change `MODEL_DIR` in `generate_audiobook.py` if yours is somewhere else.
 
 ```bash
 python3 -m venv venv
